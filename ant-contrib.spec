@@ -3,7 +3,7 @@
 %bcond_without	javadoc		# don't build javadoc
 
 %define		subver	b2
-%define		rel		1
+%define		rel		2
 Summary:	Collection of tasks for Ant
 Name:		ant-contrib
 Version:	1.0
